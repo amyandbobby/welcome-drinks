@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Amy & Bobby//Welcome Drinks//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:welcome-drinks-20270306@amy-and-bobby
+DTSTAMP:20261216T000000Z
+DTSTART:20270307T010000Z
+DTEND:20270307T030000Z
+SUMMARY:Welcome Drinks · Amy & Bobby
+LOCATION:The Shorely at Marina Village\, 849 Seabreeze Blvd\, Fort Lauderd
+ ale\, FL 33316
+DESCRIPTION:Welcome drinks aboard the white boat at the marina. We're host
+ ing drinks only\; the food vendors right in front of the boat have food a
+ vailable for purchase.\n\nhttps://amyandbobby.github.io/welcome-drinks/
+URL:https://amyandbobby.github.io/welcome-drinks/
+END:VEVENT
+END:VCALENDAR

@@ -216,7 +216,7 @@ html.js:not(.reduced) [data-r].in{opacity:1;transform:none}
       <p class="note rv" style="--i:6">Drinks on the water, the night before we say I do</p>
     </div>
   </div>
-  <p class="links rv" style="--i:7"><a id="ics" href="#" download="welcome-drinks-amy-bobby.ics">Add to calendar</a><span class="mid" aria-hidden="true"></span><a id="gcal" href="#" target="_blank" rel="noopener">Google</a></p>
+  <p class="links rv" style="--i:7"><a id="ics" href="amy-bobby-welcome-drinks.ics">Add to calendar</a><span class="mid" aria-hidden="true"></span><a id="gcal" href="#" target="_blank" rel="noopener">Google</a></p>
   <a class="more rv" style="--i:8" href="#find"><span>Where to find us</span><i aria-hidden="true"></i></a>
 </section>
 
@@ -370,13 +370,13 @@ var EVENT = {
   var $ = function (id) { return document.getElementById(id); }, E = EVENT, q = encodeURIComponent(E.mapQuery);
   $('dir').href = 'https://www.google.com/maps/dir/?api=1&destination=' + q;
   $('amap').href = 'https://maps.apple.com/?daddr=' + q;
-  $('gcal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(E.title) +
+  var gUrl = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(E.title) +
     '&dates=' + E.start + '/' + E.end + '&location=' + encodeURIComponent(E.location) + '&details=' + encodeURIComponent(E.details);
-  var esc = function (s) { return s.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,'); };
-  var ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Amy & Bobby//Welcome Drinks//EN', 'CALSCALE:GREGORIAN', 'BEGIN:VEVENT',
-    'UID:welcome-drinks-20270306@amy-and-bobby', 'DTSTAMP:20261216T000000Z', 'DTSTART:' + E.start, 'DTEND:' + E.end,
-    'SUMMARY:' + esc(E.title), 'LOCATION:' + esc(E.location), 'DESCRIPTION:' + esc(E.details), 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
-  $('ics').href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+  $('gcal').href = gUrl;
+  /* "Add to calendar" opens amy-bobby-welcome-drinks.ics, a real file beside this page (if the time or place changes, change it
+     there too). iPhones, iPads and Macs show it as an event to add. Most Android calendars can't open such a file,
+     so on Android the button opens Google Calendar instead. */
+  if (/Android/i.test(navigator.userAgent)) { var ics = $('ics'); ics.href = gUrl; ics.target = '_blank'; ics.rel = 'noopener'; }
 
   /* the card's lines rise in once the fonts are ready (or after a second, whichever comes first) */
   var de = document.documentElement, started = false;
