@@ -13,18 +13,17 @@
 <meta property="og:title" content="Welcome Drinks · Amy &amp; Bobby">
 <meta property="og:description" content="Saturday, March 6, 2027 · 8:00–10:00 PM · The Shorely at Marina Village, Fort Lauderdale">
 <meta property="og:url" content="https://amyandbobby.github.io/welcome-drinks/">
-<meta property="og:image" content="https://amyandbobby.github.io/welcome-drinks/assets/og-welcome-drinks.jpg">
+<meta property="og:image" content="https://amyandbobby.github.io/welcome-drinks/assets/og-welcome-drinks-citrus.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Welcome drinks with Amy &amp; Bobby: Saturday, March 6, 2027, 8:00 to 10:00 PM, The Shorely at Marina Village, Fort Lauderdale.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://amyandbobby.github.io/welcome-drinks/assets/og-welcome-drinks.jpg">
+<meta name="twitter:image" content="https://amyandbobby.github.io/welcome-drinks/assets/og-welcome-drinks-citrus.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23F4ECE1'/%3E%3Ccircle cx='32' cy='32' r='27' fill='none' stroke='%2394455A' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Didot,Bodoni 72,Bodoni MT,serif' font-size='23' fill='%232C3524'%3EA%26amp;B%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="assets/flower-frame.webp" media="(min-width: 460px)">
-<link rel="preload" as="image" href="assets/flower-frame-tall.webp" media="(max-width: 459px)">
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Jost:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/citrus-frame.webp">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
 <script>
 document.documentElement.classList.add('js');
 if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('reduced');
@@ -45,14 +44,14 @@ if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentEle
   --rule:rgba(44,53,36,.3);
 
   --disp:"Bodoni Moda",Didot,"Bodoni 72",serif;
-  --body:"Cormorant Garamond",Georgia,serif;
+  --body:"EB Garamond",Garamond,Georgia,serif;
   --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
   --script:"Pinyon Script",cursive;
   --ease:cubic-bezier(.16,1,.3,1);
 }
 *{box-sizing:border-box;margin:0;padding:0;font-variant-numeric:lining-nums !important}
 html{background:var(--paper);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{color:var(--olive);font:500 20px/1.55 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+body{color:var(--olive);font:500 19px/1.55 var(--body);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
   background:radial-gradient(120% 70% at 50% 0%, rgba(255,251,244,.7), transparent 70%) var(--paper);min-height:100vh;overflow-x:hidden}
 a{color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -63,90 +62,87 @@ a{color:inherit}
 main,footer{position:relative;z-index:1}
 
 /* ───────────── the card ───────────── */
-.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px, 3svh, 30px);
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px, 2.4svh, 30px);
   padding:max(24px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right)) max(22px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left))}
 .card-wrap{position:relative;width:min(100%, 600px);container-type:inline-size;filter:drop-shadow(0 30px 30px rgba(40,30,20,.18)) drop-shadow(0 2px 3px rgba(40,30,20,.12))}
 .card{position:relative;isolation:isolate;width:100%;background:var(--card);border-radius:3px;
   box-shadow:inset 0 0 0 10px var(--card),inset 0 0 0 11px rgba(160,132,82,.5),inset 0 0 0 15px var(--card),inset 0 0 0 16px rgba(160,132,82,.28);
   display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
-  padding:19% clamp(40px, 12%, 84px) 25%;
-  --fr:1.506;--fs:1;aspect-ratio:1 / calc(var(--fr) * var(--fs))}   /* at least as tall as its painted frame, and taller when the words need it */
+  padding:24% clamp(40px, 12%, 84px) 31%;
+  --fr:1.506;--fs:.66;aspect-ratio:1 / var(--fr)}   /* at least as tall as the painting is, and taller when the words need it */
 .card p,.card h1{text-shadow:0 1px 0 rgba(255,255,255,.9)}
 
-/* the border: the watercolour frame of garden flowers from the wedding invitation, one painting shown in three pieces (its top
-   half pinned to the top, its bottom half to the bottom, and the middle of the vines filling any gap) so a taller card never
-   stretches it. --fr: the painting's height for each unit of its width; --fs: how much wider than the card it's drawn. */
-.frame{position:absolute;inset:0;z-index:-1;container-type:size;pointer-events:none}
-.frame i{position:absolute;left:0;right:0;background:url(assets/flower-frame.webp) no-repeat;background-size:calc(var(--fs) * 100%) auto;
-  --half:calc(var(--fr) * var(--fs) * 50cqw);--x:clamp(0px, 50cqh - var(--half), 4cqw)}
-.frame .ft,.frame .fb{height:calc(var(--half) + var(--x))}
-.frame .ft{top:0;background-position:50% 0;
-  -webkit-mask-image:linear-gradient(#000 calc(100% - 2 * var(--x)), transparent);mask-image:linear-gradient(#000 calc(100% - 2 * var(--x)), transparent)}
-.frame .fb{bottom:0;background-position:50% 100%;
-  -webkit-mask-image:linear-gradient(0deg, #000 calc(100% - 2 * var(--x)), transparent);mask-image:linear-gradient(0deg, #000 calc(100% - 2 * var(--x)), transparent)}
-.frame .fm{top:calc(var(--half) - var(--x));bottom:calc(var(--half) - var(--x));background-position:50% 50%;transform:scaleX(-1);
-  -webkit-mask-image:linear-gradient(transparent, #000 calc(2 * var(--x)), #000 calc(100% - 2 * var(--x)), transparent);
-  mask-image:linear-gradient(transparent, #000 calc(2 * var(--x)), #000 calc(100% - 2 * var(--x)), transparent)}
+/* the border: a watercolour painting of lemons, limes, white garden roses and olive leaves (made for this page in Higgsfield) with
+   a spray in its top-left corner and one in its bottom-right. Only those two corners are shown, each pinned to its own corner of the
+   card, so a taller card never stretches them. They're drawn smaller than the card and run a little off its edges, so the flowers
+   never reach the words. --fr: the painting's height for each unit of its width; --fs: its width as a share of the card's. */
+.frame{position:absolute;inset:0;z-index:-1;container-type:size;pointer-events:none;overflow:hidden;border-radius:3px}
+.frame i{position:absolute;background:url(assets/citrus-frame.webp) no-repeat;background-size:calc(var(--fs) * 100cqw) auto;height:calc(var(--fr) * var(--fs) * 50cqw)}
+.frame .ft{top:0;left:0;width:calc(var(--fs) * 80cqw);background-position:-3cqw -3cqw;
+  -webkit-mask-image:linear-gradient(#000 72%, transparent 88%);mask-image:linear-gradient(#000 72%, transparent 88%)}
+.frame .fb{bottom:0;right:0;width:76cqw;background-position:right -3cqw bottom -3cqw;
+  -webkit-mask-image:linear-gradient(0deg, #000 72%, transparent 94%);mask-image:linear-gradient(0deg, #000 72%, transparent 94%)}
 /* on a laptop or a landscape screen the card is sized to the window's height, so it shows whole with the links and the cue to scroll under it */
-@media (orientation:landscape) and (min-width:700px){ .card-wrap{width:min(100%, clamp(360px, calc((100vh - 205px) / 1.506), 600px))} }
-@media (max-width:459px){
-  .card{--fr:1.768;--fs:1.06;padding:22% 15% 28%}
-  .frame i{background-image:url(assets/flower-frame-tall.webp)}
+@media (orientation:landscape) and (min-width:700px){
+  .hero{padding-top:max(16px, env(safe-area-inset-top));gap:clamp(12px, 2svh, 30px)}
+  .card-wrap{width:min(100%, clamp(340px, calc((100vh - 270px) / 1.506), 600px))}
 }
-@supports not (height:1cqh){ .frame .ft,.frame .fb{height:50%;-webkit-mask-image:none;mask-image:none} .frame .fm{display:none} }
+@media (max-width:459px){ .card{--fs:.74;padding:26% 12% 35%} }
+/* browsers too old to size the pieces to the card show it with just its gold lines */
+@supports not (width:1cqw){ .frame{display:none} }
 
-.title{font:500 clamp(31px, 8.6vw, 54px)/1.04 var(--disp);font-size:clamp(28px, 9cqw, 54px);font-variation-settings:"opsz" 72;text-transform:uppercase;letter-spacing:.12em;margin-right:-.12em;color:var(--olive)}
+.title{font:500 clamp(31px, 8.6vw, 54px)/1.04 var(--disp);font-size:clamp(28px, 9cqw, 54px);font-variation-settings:"opsz" 14;text-transform:uppercase;letter-spacing:.12em;margin-right:-.12em;color:var(--olive)}
 .title span{display:block}
 .names{font:400 clamp(38px, 11.2vw, 66px)/1.15 var(--script);font-size:clamp(34px, 11cqw, 66px);color:var(--rose-ink);margin:clamp(4px, 1vw, 10px) 0 0;white-space:nowrap}
 .names .amp{font-size:.86em}
 .glass-rule{display:flex;align-items:center;justify-content:center;gap:14px;width:min(100%, 330px);margin:clamp(12px, 2.4vw, 20px) 0 clamp(14px, 2.6vw, 22px);color:var(--gold)}
 .glass-rule::before,.glass-rule::after{content:"";flex:1;height:1px;background:currentColor;opacity:.65}
 .glass-rule svg{width:clamp(30px, 7vw, 40px);height:auto;flex:none;overflow:visible}
-.day{font:500 clamp(20px, 5.3vw, 28px)/1.25 var(--disp);font-size:clamp(19px, 4.7cqw, 28px);font-variation-settings:"opsz" 28;color:var(--olive);letter-spacing:.01em;text-wrap:balance}
-.time{font:500 clamp(13px, 3.4vw, 15px)/1.4 var(--sans);font-size:clamp(12.5px, 2.5cqw, 15px);text-transform:uppercase;letter-spacing:.26em;margin-right:-.26em;color:var(--olive-2);margin-top:8px}
+.day{font:500 clamp(20px, 5.3vw, 28px)/1.25 var(--disp);font-size:clamp(19.5px, 4.8cqw, 28px);font-variation-settings:"opsz" 11;color:var(--olive);letter-spacing:.01em;text-wrap:balance}
+.time{font:500 clamp(14.5px, 3.8vw, 17px)/1.4 var(--sans);font-size:clamp(14.5px, 2.9cqw, 17px);text-transform:uppercase;letter-spacing:.2em;margin-right:-.2em;color:var(--olive);margin-top:8px}
 .dots{display:flex;align-items:center;gap:6px;margin:clamp(16px, 3vw, 24px) 0}
 .dots i{width:6px;height:6px;border-radius:50%;display:block}
-.venue{font:600 clamp(16px, 4.2vw, 22px)/1.3 var(--disp);font-size:clamp(15px, 3.7cqw, 22px);font-variation-settings:"opsz" 28;text-transform:uppercase;letter-spacing:.12em;margin-right:-.12em;color:var(--olive);text-wrap:balance;max-width:16em}
-.addr{font:500 clamp(18px, 4.6vw, 21px)/1.4 var(--body);font-size:clamp(17.5px, 3.5cqw, 21px);color:var(--olive-2);margin-top:6px;text-wrap:balance}
+.venue{font:600 clamp(15px, 4vw, 20px)/1.35 var(--disp);font-size:clamp(14.5px, 3.45cqw, 20px);font-variation-settings:"opsz" 11;text-transform:uppercase;letter-spacing:.12em;margin-right:-.12em;color:var(--olive);text-wrap:balance;max-width:16em}
+.addr{font:500 clamp(18.5px, 4.8vw, 21px)/1.45 var(--body);font-size:clamp(18.5px, 3.8cqw, 21px);color:var(--olive);margin-top:6px;text-wrap:balance}
 .addr span{display:block}
-.note{font:italic 500 clamp(19px, 4.8vw, 23px)/1.4 var(--body);font-size:clamp(18.5px, 3.85cqw, 23px);color:var(--rose-ink);margin-top:clamp(14px, 2.8vw, 22px);text-wrap:balance;max-width:17em}
+.note{font:italic 500 clamp(19px, 4.9vw, 22px)/1.45 var(--body);font-size:clamp(19px, 3.95cqw, 22px);color:var(--rose-ink);margin-top:clamp(14px, 2.8vw, 22px);text-wrap:balance;max-width:17em}
 
 /* links under the card, as on the save-the-date */
 .links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px}
-.links a{font:500 12.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--olive);text-decoration:none;
+.links a{font:500 13.5px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--olive);text-decoration:none;
   padding:10px 2px;background:linear-gradient(var(--rule),var(--rule)) 0 calc(100% - 6px)/100% 1px no-repeat;transition:background-image .3s}
 .links a:hover{background-image:linear-gradient(var(--rose-ink),var(--rose-ink))}
 .links .mid{width:3px;height:3px;border-radius:50%;background:var(--rose-ink);opacity:.8}
 .more{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:var(--olive-2);margin-top:4px}
-.more span{font:500 11.5px/1 var(--sans);letter-spacing:.28em;margin-right:-.28em;text-transform:uppercase}
+.more span{font:500 12.5px/1 var(--sans);letter-spacing:.28em;margin-right:-.28em;text-transform:uppercase}
 .more i{width:1px;height:34px;background:linear-gradient(var(--rule), transparent);position:relative;overflow:hidden}
 .more i::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--rose-ink);animation:bead 2.6s var(--ease) infinite}
 @keyframes bead{to{top:110%}}
 
 /* ───────────── where to find us ───────────── */
 .sec{display:flex;flex-direction:column;align-items:center;text-align:center;padding:clamp(56px, 9vw, 110px) max(16px, env(safe-area-inset-left)) clamp(40px, 6vw, 70px)}
-.kicker{font:500 13px/1.4 var(--sans);letter-spacing:.32em;margin-right:-.32em;text-transform:uppercase;color:var(--gold-ink)}
-.h2{font:500 clamp(30px, 7.4vw, 56px)/1.08 var(--disp);font-variation-settings:"opsz" 72;text-transform:uppercase;letter-spacing:.12em;margin:12px -.12em 0 0;color:var(--olive);text-wrap:balance}
+.kicker{font:500 14px/1.4 var(--sans);letter-spacing:.32em;margin-right:-.32em;text-transform:uppercase;color:var(--gold-ink)}
+.h2{font:500 clamp(30px, 7.4vw, 56px)/1.08 var(--disp);font-variation-settings:"opsz" 14;text-transform:uppercase;letter-spacing:.12em;margin:12px -.12em 0 0;color:var(--olive);text-wrap:balance}
 .orn{display:block;width:clamp(180px, 46vw, 240px);aspect-ratio:240/28;height:auto;color:var(--gold);margin:18px auto 0;overflow:visible}
-.lead{font:italic 500 clamp(21px, 2.4vw, 25px)/1.5 var(--body);color:var(--olive-2);max-width:27em;margin:22px auto 0;text-wrap:balance}
+.lead{font:italic 500 clamp(21px, 2.4vw, 24px)/1.55 var(--body);color:var(--olive-2);max-width:27em;margin:22px auto 0;text-wrap:balance}
 
 .paper{position:relative;background:var(--card);border-radius:3px;
   box-shadow:inset 0 0 0 8px var(--card),inset 0 0 0 9px rgba(160,132,82,.45),0 1px 2px rgba(40,30,20,.1),0 34px 70px -34px rgba(40,30,20,.45)}
 .mapcard{width:min(100%, 700px);margin-top:clamp(28px, 4vw, 44px);padding:clamp(14px, 2.4vw, 22px)}
 .mapcard svg{display:block;width:100%;height:auto;aspect-ratio:700/840;border-radius:2px}
 @media (max-width:620px){ .mapcard{padding:12px} .mapcard svg{aspect-ratio:560/840} }
-.map-cap{font:italic 500 16px/1.4 var(--body);color:var(--olive-2);margin-top:10px}
+.map-cap{font:italic 500 17px/1.4 var(--body);color:var(--olive-2);margin-top:10px}
 
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px, 2.4vw, 22px);width:min(100%, 700px);margin-top:clamp(18px, 3vw, 26px)}
 @media (max-width:620px){ .pair{grid-template-columns:1fr} }
 .cardlet{padding:clamp(26px, 4vw, 36px) clamp(22px, 4vw, 34px) clamp(24px, 3.6vw, 32px);display:flex;flex-direction:column;align-items:center}
 .cardlet svg{width:40px;height:40px;color:var(--gold);margin-bottom:12px;overflow:visible}
 .cardlet h3{font:600 15px/1.3 var(--sans);letter-spacing:.3em;margin-right:-.3em;text-transform:uppercase;color:var(--olive)}
-.cardlet p{font:500 20px/1.5 var(--body);color:var(--olive-2);margin-top:10px;max-width:19em;text-wrap:balance}
+.cardlet p{font:500 20px/1.55 var(--body);color:var(--olive);margin-top:10px;max-width:19em;text-wrap:balance}
 
 .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:clamp(26px, 4vw, 36px)}
 .btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 30px;
-  font:500 13px/1.3 var(--sans);letter-spacing:.22em;margin-right:0;text-transform:uppercase;text-decoration:none;color:var(--olive);border:1px solid currentColor;transition:color .5s var(--ease)}
+  font:500 14px/1.3 var(--sans);letter-spacing:.2em;margin-right:0;text-transform:uppercase;text-decoration:none;color:var(--olive);border:1px solid currentColor;transition:color .5s var(--ease)}
 .btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--olive);transform:scaleY(0);transform-origin:50% 100%;transition:transform .55s var(--ease)}
 .btn.solid{color:var(--card);background:var(--rose-ink);border-color:var(--rose-ink)}
 @media (hover:hover){ .btn:hover{color:var(--card)} .btn:hover::before{transform:scaleY(1)} .btn.solid:hover{border-color:var(--olive)} }
@@ -207,8 +203,8 @@ html.js:not(.reduced) [data-r].in{opacity:1;transform:none}
 <section class="hero" id="top">
   <div class="card-wrap">
     <div class="card">
-      <!-- the border: the watercolour garden flowers from the wedding invitation -->
-      <div class="frame" aria-hidden="true"><i class="fm"></i><i class="ft"></i><i class="fb"></i></div>
+      <!-- the border: watercolour lemons, limes and garden roses in two corners -->
+      <div class="frame" aria-hidden="true"><i class="ft"></i><i class="fb"></i></div>
       <h1 class="title rv" style="--i:0"><span>Welcome</span> <span>Drinks</span></h1>
       <p class="names rv" style="--i:1">Amy <span class="amp">&amp;</span> Bobby</p>
       <div class="glass-rule rv" style="--i:2" aria-hidden="true"><svg viewBox="0 0 40 52"><use href="#glass"/></svg></div>
@@ -256,7 +252,7 @@ html.js:not(.reduced) [data-r].in{opacity:1;transform:none}
       <!-- the ocean and the beach -->
       <rect width="700" height="72" fill="url(#ocean)"/>
       <path d="M96 26q14-6 28 0t28 0M470 22q14-6 28 0t28 0M540 44q14-6 28 0t28 0" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity=".55" stroke-linecap="round"/>
-      <text x="350" y="43" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="26" fill="#3E4733" opacity=".75">Atlantic Ocean</text>
+      <text x="350" y="43" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="26" fill="#3E4733" opacity=".75">Atlantic Ocean</text>
       <path d="M0 62C70 74 140 56 220 66S380 78 460 64 610 56 700 68V152H0z" fill="#EFE3CA"/>
       <path d="M0 62C70 74 140 56 220 66S380 78 460 64 610 56 700 68" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".8"/>
       <g><use href="#shrub" x="230" y="114" width="30" height="26"/><use href="#shrub" x="282" y="120" width="34" height="28"/><use href="#shrub" x="340" y="116" width="26" height="22"/>
@@ -295,7 +291,7 @@ html.js:not(.reduced) [data-r].in{opacity:1;transform:none}
         <use href="#umb" x="88" y="474" width="24" height="24"/><use href="#umb" x="588" y="474" width="24" height="24"/></g>
       <rect x="140" y="452" width="420" height="76" rx="38" fill="#FBF7EF" stroke="#C8697F" stroke-width="1.6"/>
       <text x="352.5" y="485" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-weight="500" font-size="24" letter-spacing="5" fill="#2C3524">FOOD VENDORS</text>
-      <text x="350" y="514" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="26" fill="#94455A">food available for purchase</text>
+      <text x="350" y="514" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="26" fill="#94455A">food available for purchase</text>
 
       <!-- the dock and the marina -->
       <rect y="540" width="700" height="16" fill="#CBB28A"/>
@@ -328,8 +324,8 @@ html.js:not(.reduced) [data-r].in{opacity:1;transform:none}
       <!-- the drinks label -->
       <rect x="150" y="702" width="402" height="76" rx="38" fill="#94455A"/>
       <text x="353.5" y="735" text-anchor="middle" font-family="Jost, system-ui, sans-serif" font-weight="500" font-size="24" letter-spacing="5" fill="#FBF7EF">WELCOME DRINKS</text>
-      <text x="351" y="764" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="26" fill="#F6E3E7">aboard the white boat</text>
-      <text x="96" y="820" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="24" fill="#2C3524" opacity=".7">Marina</text>
+      <text x="351" y="764" text-anchor="middle" font-family="EB Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="26" fill="#F6E3E7">aboard the white boat</text>
+      <text x="96" y="820" font-family="EB Garamond, Georgia, serif" font-style="italic" font-weight="500" font-size="24" fill="#2C3524" opacity=".7">Marina</text>
     </svg>
     <figcaption class="map-cap">A sketch of the marina, not to scale</figcaption>
   </figure>
